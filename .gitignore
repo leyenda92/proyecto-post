@@ -29,10 +29,6 @@ frontend/node_modules/
 frontend/build/
 frontend/dist/
 
-# Archivos de entorno del frontend
-frontend/.env
-frontend/.env.local
-
 # Logs de npm/yarn
 npm-debug.log*
 yarn-debug.log*
