@@ -24,6 +24,7 @@ proyecto-posts/
 │   └── .env
 └── frontend/
     ├── package.json
+    └── .env
     ├── public/
     │   └── index.html
     └── src/
